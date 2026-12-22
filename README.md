@@ -1,3 +1,12 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/branding/banner-dark.png">
+    <img src="docs/branding/banner-light.png" alt="Kompas Skills: Work lessons for AI." width="100%">
+  </picture>
+</p>
+
+Kompas Skills is a set of work lessons for AI models that write and review code.
+
 # kompas-skills
 
 General lessons for AI models that plan, write, review and run code: work habits, prompting
